@@ -14,3 +14,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line: the excuse admits the alarm rang, which makes
+# the lie funnier than denying it. Promoting a scream to
+# background music is what a half-asleep brain genuinely does,
+# and sleeping through a concert gives the failure a venue,
+# an audience of one, and absolutely no encore.
